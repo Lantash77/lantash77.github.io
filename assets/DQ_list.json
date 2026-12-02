@@ -74631,10 +74631,26 @@
           "episode_ID": "1305028"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 9",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/94508a7a-87a7-4092-aa67-f958a858295c"
+          ],
+          "episode": "9",
+          "episode_ID": "1305029"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 10",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/3bf940fe-92b5-43f0-9e13-33768bbe6dd3"
+          ],
+          "episode": "10",
+          "episode_ID": "13050210"
         },
         {
           "ep_title": "Odcinek 11<strong>Premiera w Korei: 04.12.2026 </strong>",
@@ -91633,11 +91649,14 @@
           "episode_ID": "1303088"
         },
         {
-          "ep_title": "Odcinek 9<strong>Premiera w Japonii i Korei: 01.12.2026 </strong>",
+          "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
+        },
+        {
+          "ep_title": "Odcinek 10<strong>Premiera w Japonii i Korei: 08.12.2026 </strong>",
           "players": [],
           "links": [],
-          "episode": "9",
-          "episode_ID": "1303089"
+          "episode": "10",
+          "episode_ID": "13030810"
         }
       ]
     },
@@ -123865,7 +123884,7 @@
     },
     "Dramat": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/dramat/",
-      "gen_count": "449"
+      "gen_count": "450"
     },
     "Ekranizacja Mangi/Anime": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/ekranizacja-mangianime/",
@@ -123917,7 +123936,7 @@
     },
     "Melodramat": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/melodramat/",
-      "gen_count": "119"
+      "gen_count": "120"
     },
     "Muzyczny": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/muzyczny/",
@@ -123965,7 +123984,7 @@
     },
     "Romans": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/romans/",
-      "gen_count": "597"
+      "gen_count": "598"
     },
     "Science-Fiction": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/science-fiction/",
