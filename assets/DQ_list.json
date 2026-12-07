@@ -25226,6 +25226,9 @@
           "episode_ID": "12931110"
         },
         {
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+        },
+        {
           "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
         }
       ]
@@ -96518,9 +96521,13 @@
           "episode_ID": "12478934"
         },
         {
-          "ep_title": "Odcinek 35<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 35",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/66fa1a45-b2e6-405b-adde-edf8c576cf86"
+          ],
           "episode": "35",
           "episode_ID": "12478935"
         },
@@ -97814,9 +97821,13 @@
           "episode_ID": "12019432"
         },
         {
-          "ep_title": "Odcinek 33<img decoding=\"async\" class=\"alignnone size-full wp-image-38171\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 33",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/ff2bc757-f70b-4675-882a-37cfe20b3fbc"
+          ],
           "episode": "33",
           "episode_ID": "12019433"
         },
