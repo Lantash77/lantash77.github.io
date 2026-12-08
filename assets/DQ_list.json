@@ -25226,7 +25226,11 @@
           "episode_ID": "12931110"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 11<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
+          "players": [],
+          "links": [],
+          "episode": "11",
+          "episode_ID": "12931111"
         },
         {
           "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
@@ -74667,14 +74671,14 @@
           "episode_ID": "13050210"
         },
         {
-          "ep_title": "Odcinek 11<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
-          "players": [],
-          "links": [],
-          "episode": "11",
-          "episode_ID": "13050211"
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
         },
         {
-          "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
+          "ep_title": "Odcinek 12 - Fina\u0142<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
+          "players": [],
+          "links": [],
+          "episode": "12",
+          "episode_ID": "13050212"
         }
       ]
     },
@@ -122187,7 +122191,33 @@
       ]
     },
     {
-      "error": "<Response [404]>"
+      "link": "https://www.dramaqueen.pl/film/pozostale/au-revoir-taipei/",
+      "title": "Au Revoir Taipei",
+      "thumb": "https://www.dramaqueen.pl/wp-content/uploads/2019/07/aurevoirtaipeikat.jpg",
+      "poster": "https://www.dramaqueen.pl/wp-content/uploads/2019/07/aurevoirtaipeikat.jpg",
+      "type": "movie",
+      "title_ID": "3851",
+      "fanart": "",
+      "plot": "Kai podkochuje si\u0119 w Faye, francuzce, kt\u00f3ra wraca do Pary\u017ca. Ch\u0142opak sp\u0119dza wiele godzin w ksi\u0119garni, gdzie czyta francuskie podr\u0119czniki, na kt\u00f3re go nie sta\u0107. Zdeterminowany chce pojecha\u0107 za ni\u0105. Lokalny gangster proponuje ch\u0142opakowi kupno biletu w zamian za podpisanie paktu. Nie zadaj\u0105c wielu pyta\u0144, Kai idzie na uk\u0142ad z przest\u0119pc\u0105, co okazuje si\u0119 by\u0107 fatalne w skutkach.",
+      "banner": "https://www.dramaqueen.pl/wp-content/uploads/2019/07/aurevoirtaipeiheader.jpg",
+      "genre": [
+        "komedia",
+        "romans"
+      ],
+      "year": "2010",
+      "episodes": [
+        {
+          "ep_title": "Film",
+          "players": [
+            "DQ Player"
+          ],
+          "links": [
+            "https://iframe.mediadelivery.net/embed/43012/7163ed85-c36f-46f6-96ea-5aefa0d3c4b3"
+          ],
+          "episode": "1",
+          "episode_ID": "38511"
+        }
+      ]
     },
     {
       "link": "https://www.dramaqueen.pl/film/pozostale/bad-genius/",
@@ -123956,11 +123986,11 @@
     },
     "Komedia": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/komedia/",
-      "gen_count": "360"
+      "gen_count": "361"
     },
     "Komedia Romantyczna": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/komedia-romantyczna/",
-      "gen_count": "126"
+      "gen_count": "127"
     },
     "kostiumowy": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/kostiumowy/",
@@ -124032,7 +124062,7 @@
     },
     "Romans": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/romans/",
-      "gen_count": "599"
+      "gen_count": "600"
     },
     "Science-Fiction": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/science-fiction/",
