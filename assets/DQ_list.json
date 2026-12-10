@@ -25226,9 +25226,13 @@
           "episode_ID": "12931110"
         },
         {
-          "ep_title": "Odcinek 11<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 11",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/256db5af-6189-46a3-bcab-79fbc39347e6"
+          ],
           "episode": "11",
           "episode_ID": "12931111"
         },
@@ -63648,6 +63652,9 @@
           "episode_ID": "12285226"
         },
         {
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+        },
+        {
           "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
         }
       ]
@@ -74671,7 +74678,15 @@
           "episode_ID": "13050210"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 11",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/bf33c6c2-b4de-4f0a-8e15-4b8298b3b72e"
+          ],
+          "episode": "11",
+          "episode_ID": "13050211"
         },
         {
           "ep_title": "Odcinek 12 - Fina\u0142<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
@@ -91670,18 +91685,29 @@
           "episode_ID": "1303088"
         },
         {
-          "ep_title": "Odcinek 9<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 9",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/8a8932c2-901d-460f-9e10-9afa0e664fd9"
+          ],
           "episode": "9",
           "episode_ID": "1303089"
         },
         {
-          "ep_title": "Odcinek 10<strong>Premiera w Japonii i Korei: 08.12.2026 </strong>",
+          "ep_title": "Odcinek 10<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
           "players": [],
           "links": [],
           "episode": "10",
           "episode_ID": "13030810"
+        },
+        {
+          "ep_title": "Odcinek 11 - Fina\u0142<strong>Premiera w Japonii i Korei: 15.12.2026 </strong>",
+          "players": [],
+          "links": [],
+          "episode": "11",
+          "episode_ID": "13030811"
         }
       ]
     },
@@ -123962,7 +123988,7 @@
     },
     "Dramat": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/dramat/",
-      "gen_count": "450"
+      "gen_count": "451"
     },
     "Ekranizacja Mangi/Anime": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/ekranizacja-mangianime/",
@@ -124058,7 +124084,7 @@
     },
     "Rodzinny": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/rodzinny/",
-      "gen_count": "48"
+      "gen_count": "49"
     },
     "Romans": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/romans/",
