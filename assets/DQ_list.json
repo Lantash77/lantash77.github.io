@@ -44193,7 +44193,74 @@
       ]
     },
     {
-      "error": "<Response [404]>"
+      "link": "https://www.dramaqueen.pl/drama/koreanska/may-i-help-you/",
+      "title": "May I Help You",
+      "thumb": "https://www.dramaqueen.pl/wp-content/uploads/2023/05/may-i-help-you-ikonka.jpg",
+      "poster": "https://www.dramaqueen.pl/wp-content/uploads/2023/05/may-i-help-you-ikonka.jpg",
+      "type": "drama",
+      "tvshowtitle": "May I Help You",
+      "title_ID": "109416",
+      "fanart": "",
+      "plot": "Baek Dong Ju jest kierowniczk\u0105 zak\u0142adu pogrzebowego. Nikt nie wie, \u017ce dziewczyna posiada niezwyk\u0142\u0105 zdolno\u015b\u0107: widzi i rozmawia ze zmar\u0142ymi, kt\u00f3rzy prosz\u0105 j\u0105 o spe\u0142nienie ich ostatniego \u017cyczenia. Je\u015bli Dong Ju tego nie zrobi, spotka j\u0105 pech. Aby uwolni\u0107 si\u0119 od pracy, musi spe\u0142ni\u0107 21 \u017cycze\u0144. W tym wszystkim pomaga jej Kim Jib Sa pracuj\u0105cy w biurze \u201eIldangbaek\u201d, kt\u00f3rego w\u0142a\u015bcicielem jest jego wujek Vincent. Jego zadaniem jest pomaganie ludziom na ka\u017cdej p\u0142aszczy\u017anie, a ka\u017cde zlecenie kosztuje 100 won\u00f3w. Czy Jib Sa pomo\u017ce dziewczynie uwolni\u0107 si\u0119 od duch\u00f3w?  Jak potocz\u0105 si\u0119 losy tej dw\u00f3jki?",
+      "banner": "https://www.dramaqueen.pl/wp-content/uploads/2023/05/may-i-help-you-header.jpg",
+      "genre": [
+        "fantasy",
+        "tajemnice",
+        "romans"
+      ],
+      "year": "2022",
+      "episodes": [
+        {
+          "ep_title": "Odcinek 1",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/f34f1e47-1434-4f76-a977-226ea5e07213"
+          ],
+          "episode": "1",
+          "episode_ID": "1094161"
+        },
+        {
+          "ep_title": "Odcinek 2",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/291be1a9-e9ea-4235-8648-9c7576092332"
+          ],
+          "episode": "2",
+          "episode_ID": "1094162"
+        },
+        {
+          "ep_title": "Odcinek 3",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/7dd91a56-cc78-4bfc-a5c0-a2b2c5dd3a05"
+          ],
+          "episode": "3",
+          "episode_ID": "1094163"
+        },
+        {
+          "ep_title": "Odcinek 4",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/6cfa2fe1-c649-4c4e-a38c-b8f6f96789d9"
+          ],
+          "episode": "4",
+          "episode_ID": "1094164"
+        },
+        {
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+        },
+        {
+          "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
+        }
+      ]
     },
     {
       "link": "https://www.dramaqueen.pl/drama/koreanska/melting-me-softly/",
@@ -63659,9 +63726,13 @@
           "episode_ID": "12285226"
         },
         {
-          "ep_title": "Odcinek 27<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 27",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/1ae8aa25-4e5e-4117-aa16-38ed4ca3ab45"
+          ],
           "episode": "27",
           "episode_ID": "12285227"
         },
@@ -74700,7 +74771,15 @@
           "episode_ID": "13050211"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 12 - Fina\u0142",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/f2d724c4-51bf-4972-a4e9-3aef0d1b6e40"
+          ],
+          "episode": "12",
+          "episode_ID": "13050212"
         }
       ]
     },
@@ -91703,7 +91782,7 @@
           "episode_ID": "1303089"
         },
         {
-          "ep_title": "Odcinek 10<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
+          "ep_title": "Odcinek 10<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
           "players": [],
           "links": [],
           "episode": "10",
@@ -96569,9 +96648,13 @@
           "episode_ID": "12478935"
         },
         {
-          "ep_title": "Odcinek 36<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 36",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/85a99bd3-2b8f-4ff0-b45d-96b970a18422"
+          ],
           "episode": "36",
           "episode_ID": "12478936"
         },
@@ -97861,9 +97944,13 @@
           "episode_ID": "12019433"
         },
         {
-          "ep_title": "Odcinek 34<img decoding=\"async\" class=\"alignnone size-full wp-image-38171\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 34",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/ca4d9f6d-236a-466c-8c48-970290b14ed3"
+          ],
           "episode": "34",
           "episode_ID": "12019434"
         },
@@ -106454,9 +106541,13 @@
           "episode_ID": "1292889"
         },
         {
-          "ep_title": "Odcinek 10<img decoding=\"async\" class=\"alignnone size-full wp-image-38171\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 10",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/dd5dee40-f17c-4a41-a3a7-ca65bdada7d6"
+          ],
           "episode": "10",
           "episode_ID": "12928810"
         },
@@ -124003,7 +124094,7 @@
     },
     "Fantasy": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/fantasy/",
-      "gen_count": "236"
+      "gen_count": "237"
     },
     "Historyczny": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/historyczny/",
@@ -124091,7 +124182,7 @@
     },
     "Romans": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/romans/",
-      "gen_count": "599"
+      "gen_count": "600"
     },
     "Science-Fiction": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/science-fiction/",
@@ -124119,7 +124210,7 @@
     },
     "Tajemnice": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/tajemnice/",
-      "gen_count": "251"
+      "gen_count": "252"
     },
     "Taneczny": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/taneczny/",
