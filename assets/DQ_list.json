@@ -25248,6 +25248,9 @@
           "episode_ID": "12931112"
         },
         {
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+        },
+        {
           "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
         }
       ]
@@ -91797,7 +91800,11 @@
           "episode_ID": "13030810"
         },
         {
-          "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
+          "ep_title": "Odcinek 11 - Fina\u0142<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
+          "players": [],
+          "links": [],
+          "episode": "11",
+          "episode_ID": "13030811"
         }
       ]
     },
@@ -112181,36 +112188,7 @@
         }
       ]
     },
-    {
-      "link": "https://www.dramaqueen.pl/film/koreanski/3-iron/",
-      "title": "3-Iron",
-      "thumb": "https://www.dramaqueen.pl/wp-content/uploads/2019/12/3-iron-ikonka.jpg",
-      "poster": "https://www.dramaqueen.pl/wp-content/uploads/2019/12/3-iron-ikonka.jpg",
-      "type": "movie",
-      "title_ID": "71439",
-      "fanart": "",
-      "plot": "Tae Suk jest m\u0142odym bezdomnym, kt\u00f3ry w\u0142amuje si\u0119 do cudzych mieszka\u0144, gdy te zostaj\u0105 opuszczone na czas urlopu przez ich w\u0142a\u015bcicieli. Nigdy nic z nich nie kradnie. Robi tam jedynie pranie, naprawia popsute rzeczy, a przed snem ogl\u0105da telewizj\u0119. Nast\u0119pnego dnia, po przespanej nocy, wychodzi z mieszka\u0144, zostawiaj\u0105c je czystymi oraz nienaruszonymi. Pewnego dnia wchodzi do opuszczonego domu zamo\u017cnego ma\u0142\u017ce\u0144stwa. Na pocz\u0105tku nic nie wskazuje na to, i\u017c w domu przebywa jaki\u015b cz\u0142owiek, jednak\u017ce, jak si\u0119 p\u00f3\u017aniej okazuje, przez ca\u0142y czas pobytu na posesji g\u0142\u00f3wny bohater obserwowany jest przez mieszkaj\u0105c\u0105 tam kobiet\u0119 \u2013 \u017con\u0119 w\u0142a\u015bciciela, nad kt\u00f3r\u0105 ten si\u0119 zn\u0119ca.",
-      "banner": "https://www.dramaqueen.pl/wp-content/uploads/2019/12/3-iron-header.jpg",
-      "genre": [
-        "tajemnice",
-        "romans",
-        "melodramat"
-      ],
-      "year": "2004",
-      "episodes": [
-        {
-          "ep_title": "Film",
-          "players": [
-            "DQ-Player"
-          ],
-          "links": [
-            "dqplayer|https://iframe.mediadelivery.net/embed/43012/b78a430a-663f-4db7-ab60-08a6bfd1774a"
-          ],
-          "episode": "1",
-          "episode_ID": "714391"
-        }
-      ]
-    },
+    null,
     {
       "link": "https://www.dramaqueen.pl/film/koreanski/a-blood-pledge/",
       "title": "A Blood Pledge",
@@ -124070,7 +124048,7 @@
     },
     "Akcja": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/akcja/",
-      "gen_count": "201"
+      "gen_count": "202"
     },
     "Biograficzny": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/biograficzny/",
@@ -124110,7 +124088,7 @@
     },
     "Komedia": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/komedia/",
-      "gen_count": "361"
+      "gen_count": "362"
     },
     "Komedia Romantyczna": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/komedia-romantyczna/",
@@ -124122,7 +124100,7 @@
     },
     "Krymina\u0142": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/kryminal/",
-      "gen_count": "122"
+      "gen_count": "123"
     },
     "Kulinarny": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/kulinarny/",
@@ -124222,7 +124200,7 @@
     },
     "Thriller": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/thriller/",
-      "gen_count": "242"
+      "gen_count": "243"
     },
     "Web Drama": {
       "gen_link": "https://www.dramaqueen.pl/gatunek/web-drama/",
