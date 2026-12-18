@@ -25248,9 +25248,13 @@
           "episode_ID": "12931112"
         },
         {
-          "ep_title": "Odcinek 13<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 13",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/10b3ed6c-ec89-45fc-9d77-fbfdad1525c4"
+          ],
           "episode": "13",
           "episode_ID": "12931113"
         },
@@ -44212,7 +44216,7 @@
       "tvshowtitle": "May I Help You",
       "title_ID": "109416",
       "fanart": "",
-      "plot": "Baek Dong Ju jest kierowniczk\u0105 zak\u0142adu pogrzebowego. Nikt nie wie, \u017ce dziewczyna posiada niezwyk\u0142\u0105 zdolno\u015b\u0107: widzi i rozmawia ze zmar\u0142ymi, kt\u00f3rzy prosz\u0105 j\u0105 o spe\u0142nienie ich ostatniego \u017cyczenia. Je\u015bli Dong Ju tego nie zrobi, spotka j\u0105 pech. Aby uwolni\u0107 si\u0119 od pracy, musi spe\u0142ni\u0107 21 \u017cycze\u0144. W tym wszystkim pomaga jej Kim Jib Sa pracuj\u0105cy w biurze \u201eIldangbaek\u201d, kt\u00f3rego w\u0142a\u015bcicielem jest jego wujek Vincent. Jego zadaniem jest pomaganie ludziom na ka\u017cdej p\u0142aszczy\u017anie, a ka\u017cde zlecenie kosztuje 100 won\u00f3w. Czy Jib Sa pomo\u017ce dziewczynie uwolni\u0107 si\u0119 od duch\u00f3w?  Jak potocz\u0105 si\u0119 losy tej dw\u00f3jki?",
+      "plot": "Baek Dong Joo pracuje w zak\u0142adzie pogrzebowym. Nikt nie wie, \u017ce dziewczyna posiada niezwyk\u0142\u0105 zdolno\u015b\u0107: widzi i rozmawia ze zmar\u0142ymi, kt\u00f3rzy prosz\u0105 j\u0105 o spe\u0142nienie ich ostatniego \u017cyczenia. Je\u015bli Dong Joo tego nie zrobi, spotka j\u0105 pech. Aby uwolni\u0107 si\u0119 od pracy, musi spe\u0142ni\u0107 21 \u017cycze\u0144. W tym wszystkim pomaga jej Kim Tae Hee pracuj\u0105cy w firmie \u201eUs\u0142ugi za grosze\u201d, kt\u00f3rej w\u0142a\u015bcicielem jest jego wujek Vincent. Jego zadaniem jest pomaganie ludziom na ka\u017cdej p\u0142aszczy\u017anie, a ka\u017cde zlecenie kosztuje 100 won\u00f3w. Czy Tae Hee pomo\u017ce dziewczynie uwolni\u0107 si\u0119 od duch\u00f3w? Jak potocz\u0105 si\u0119 losy tej dw\u00f3jki?",
       "banner": "https://www.dramaqueen.pl/wp-content/uploads/2023/05/may-i-help-you-header.jpg",
       "genre": [
         "fantasy",
@@ -91804,11 +91808,7 @@
           "episode_ID": "13030810"
         },
         {
-          "ep_title": "Odcinek 11 - Fina\u0142<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/07/przet\u0142umaczonyodc.png\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-43540\" />",
-          "players": [],
-          "links": [],
-          "episode": "11",
-          "episode_ID": "13030811"
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
         }
       ]
     },
