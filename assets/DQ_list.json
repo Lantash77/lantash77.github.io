@@ -25259,7 +25259,11 @@
           "episode_ID": "12931113"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 14 - Fina\u0142 <img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
+          "players": [],
+          "links": [],
+          "episode": "14",
+          "episode_ID": "12931114"
         }
       ]
     },
@@ -41777,9 +41781,13 @@
           "episode_ID": "1287336"
         },
         {
-          "ep_title": "Odcinek 7<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
-          "players": [],
-          "links": [],
+          "ep_title": "Odcinek 7",
+          "players": [
+            "DQ-Player"
+          ],
+          "links": [
+            "dqplayer|https://iframe.mediadelivery.net/embed/43012/bcaab435-51b1-478c-9dfe-f9bfcc659d42"
+          ],
           "episode": "7",
           "episode_ID": "1287337"
         },
@@ -96711,7 +96719,11 @@
           "episode_ID": "12478937"
         },
         {
-          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
+          "ep_title": "Odcinek 38 - Fina\u0142<img decoding=\"async\" class=\"alignnone size-full wp-image-38171\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" />",
+          "players": [],
+          "links": [],
+          "episode": "38",
+          "episode_ID": "12478938"
         }
       ]
     },
@@ -106472,6 +106484,13 @@
           "episode_ID": "1299157"
         },
         {
+          "ep_title": "Odcinek 8<img decoding=\"async\" src=\"https://www.dramaqueen.pl/wp-content/uploads/2018/04/uploadnowe.jpg\" alt=\"\" width=\"193\" height=\"23\" class=\"alignnone size-full wp-image-38171\" />",
+          "players": [],
+          "links": [],
+          "episode": "8",
+          "episode_ID": "1299158"
+        },
+        {
           "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
         }
       ]
@@ -106603,6 +106622,9 @@
           ],
           "episode": "10",
           "episode_ID": "12928810"
+        },
+        {
+          "ep_title": "[COLOR=red][I]  korekta[/COLOR][/I]"
         },
         {
           "ep_title": "[COLOR=red][I]  w t\u0142umaczeniu[/COLOR][/I]"
@@ -123468,36 +123490,7 @@
         }
       ]
     },
-    {
-      "link": "https://www.dramaqueen.pl/film/pozostale/so-i-married-an-anti-fan/",
-      "title": "So I Married an Anti-Fan",
-      "thumb": "https://www.dramaqueen.pl/wp-content/uploads/2019/07/soimarriedanantifankat.jpg",
-      "poster": "https://www.dramaqueen.pl/wp-content/uploads/2019/07/soimarriedanantifankat.jpg",
-      "type": "movie",
-      "title_ID": "22577",
-      "fanart": "",
-      "plot": "Historia opowiada o m\u0142odej kobiecie, kt\u00f3ra jest reporterk\u0105. Nie maj\u0105c wyj\u015bcia, kobieta wyst\u0119puje w programie telewizyjnym, w kt\u00f3rym zawiera fikcyjny \u015blub ze s\u0142awnym gwiazdorem po tym, jak by\u0142a jego antyfank\u0105. Pr\u00f3bowa\u0142a zniszczy\u0107 mu \u017cycie poprzez pisanie negatywnych wpis\u00f3w o nim w Internecie i o\u015bmieszaniu go. Na potrzeby programu telewizyjnego para zamieszkuje razem, a nienawi\u015b\u0107 powoli przemienia si\u0119 w mi\u0142o\u015b\u0107.",
-      "banner": "https://www.dramaqueen.pl/wp-content/uploads/2019/07/soimarriedanantifanheader.jpg",
-      "genre": [
-        "komedia",
-        "romans",
-        "ekranizacja manhwy"
-      ],
-      "year": "2016",
-      "episodes": [
-        {
-          "ep_title": "Film",
-          "players": [
-            "DQ-Player"
-          ],
-          "links": [
-            "dqplayer|https://iframe.mediadelivery.net/embed/43012/976770ed-ae85-42be-87be-11ce938eca5c"
-          ],
-          "episode": "1",
-          "episode_ID": "225771"
-        }
-      ]
-    },
+    null,
     {
       "link": "https://www.dramaqueen.pl/film/pozostale/so-long-my-son/",
       "title": "So Long, My Son",
